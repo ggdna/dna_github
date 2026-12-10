@@ -15,7 +15,7 @@
       "ecosystem": null,
       "resolvedVersion": null,
       "via": null,
-      "hash": "0x22444a547c485b79"
+      "hash": "0x713461ee71e5ce9d"
     }
   ],
   "claude": {
@@ -34,7 +34,7 @@
     },
     {
       "path": ".pubignore",
-      "hash": "0x66f28ad3887c3e17"
+      "hash": "0x5b9c457fa440dfd9"
     },
     {
       "path": "doc/de/guides/setup-github-guide.md",
